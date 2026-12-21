@@ -1,192 +1,229 @@
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=7AF79A&size=30&lines=Hey!+👋+It's+me+Thilnaka!!!;I'm+a+learning+developer.+💻;I'm+a+CRAZY+cricket+fan;And+I'm+from+Sri+Lanka+🌴🌞" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B36,50:3E8E7E,100:A9CDB8&height=230&section=header&text=Thilanka%20Dilshan&fontSize=62&fontColor=E4EEEA&fontAlignY=36&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Creator%20%E2%80%A2%20Singer&descSize=20&descAlignY=58" width="100%" alt="Thilanka Dilshan" />
+</p>
+
+<p align="center">
+  <a href="https://thilankadilshan.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=3E8E7E&center=true&vCenter=true&width=600&lines=Hey!+%F0%9F%91%8B+I'm+Thilanka+from+Sri+Lanka+%F0%9F%8C%B4;Full-stack+developer+%40+Sharper+Labs;Next.js+%E2%80%A2+React+%E2%80%A2+Three.js+%E2%80%A2+Docker;Building+AI+agents+and+3D+web+games;A+CRAZY+cricket+fan+%F0%9F%8F%8F" alt="Typing intro" />
   </a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<h4 align="center">Visitor's count :eyes:</h4>
+<p align="center">
+  <a href="https://thilankadilshan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-123B36?style=for-the-badge&logo=vercel&logoColor=E4EEEA" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/thilankadilshan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/thilankad1"><img src="https://img.shields.io/badge/X-0F1419?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.youtube.com/@dilshan.diries"><img src="https://img.shields.io/badge/YouTube-CC0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/thilanka.dilzhan"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/thilanka.dishann"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=thilankadilshan&color=green&style=for-the-badge" alt="Visitor Count" />
+  <img src="https://komarev.com/ghpvc/?username=thilankadilshan&label=Profile%20views&color=3E8E7E&style=flat-square" alt="Profile views" />
+  <a href="https://github.com/thilankadilshan?tab=followers"><img src="https://img.shields.io/github/followers/thilankadilshan?label=Followers&style=flat-square&color=3E8E7E" alt="Followers" /></a>
+  <a href="https://github.com/thilankadilshan?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?label=Public%20repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fthilankadilshan&style=flat-square&color=3E8E7E" alt="Public repos" /></a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+## 🧑‍💻 About me
+
+<table>
+<tr>
+<td width="62%" valign="top">
+
+```ts
+const thilanka = {
+  role:        "Software Engineer @ Sharper Labs",
+  location:    "Nochchiyagama, Sri Lanka 🇱🇰",
+  focus:       ["Full-stack web", "3D on the web", "AI agents"],
+  daily:       ["TypeScript", "Next.js", "React", "Docker"],
+  alsoA:       ["Content creator — Dilshan DevZone", "Singer 🎤"],
+  cricket:     "CRAZY fan 🏏",
+  funFact:     "Coding is a passion, not a profession.",
+};
+```
+
+- 🔭 Building **AI agents**, **3D browser games** and **multi-tenant web apps**
+- 🌱 Currently learning **to be more extroverted** (harder than any framework 😅)
+- 👯 Open to collaborate on **React / Next.js** projects
+- 🤝 Looking for help with **backend & system design**
+- 💬 Ask me about **system design & analysis**
+
+</td>
+<td width="38%" align="center" valign="middle">
+  <img src="./gif6.gif" width="230" alt="Waving robot" />
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎮 [Gaming Arena](https://github.com/thilankadilshan/gaming-arena)
+Full-stack browser gaming platform with a Three.js 3D Mech Snake and a 3D Mars shooter.
+
+![Next.js](https://img.shields.io/badge/Next.js_14-000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000?style=flat-square&logo=threedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+[**▶ Play live**](https://gaming-arena-liard.vercel.app) · [Code](https://github.com/thilankadilshan/gaming-arena)
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 [AI Stock Agent](https://github.com/thilankadilshan/ai-stock-agent)
+An AI agent that analyses the Sri Lankan stock market (CSE) and explains what's moving.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![AI](https://img.shields.io/badge/AI_Agent-3E8E7E?style=flat-square&logo=openai&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
+
+[**▶ Try it**](https://ai-stock-agent.vercel.app) · [Code](https://github.com/thilankadilshan/ai-stock-agent)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💍 [Mangalya](https://mangalyalk.vercel.app)
+Sri Lankan wedding invitation platform: pick a template, share a link, track guest RSVPs live.
+
+![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+[**▶ Visit live**](https://mangalyalk.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 [DevZone Portfolio](https://github.com/thilankadilshan/devzone-web-app)
+My personal portfolio, with an AI-powered auto blog that writes and publishes posts.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
+![AI](https://img.shields.io/badge/AI_Blog-3E8E7E?style=flat-square&logo=openai&logoColor=white)
+
+[**▶ Visit live**](https://thilankadilshan.vercel.app) · [Code](https://github.com/thilankadilshan/devzone-web-app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📸 [Koba Photography](https://github.com/thilankadilshan/Kobaphotography)
+Fast, image-first photography portfolio built with Astro.
+
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
+
+[**▶ Visit live**](https://kobaphotography-ten.vercel.app) · [Code](https://github.com/thilankadilshan/Kobaphotography)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌴 [CeyloneTourify](https://github.com/thilankadilshan/ceylonetourify)
+Tourism site showcasing destinations across Sri Lanka.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
+
+[**▶ Visit live**](https://ceylonetourify.vercel.app) · [Code](https://github.com/thilankadilshan/ceylonetourify)
+
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Software+Engineer+Student;Full+Stack+Web+Developer;DS%20|%20AI%20|%20ML%20Enthusiast;Graphic%20Designer;Always%20learning%20new%20things&center=true&width=500&height=50"></a>
+  <sub>Also: <a href="https://codexsolutionslk.vercel.app">CodeX Solutions</a> ·
+  <a href="https://github.com/thilankadilshan/TractorPartsLK">TractorPartsLK</a> ·
+  <a href="https://github.com/thilankadilshan/UrbanNest-furniture-store">UrbanNest</a> ·
+  <a href="https://github.com/thilankadilshan?tab=repositories">all repositories →</a></sub>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
+## 🛠️ Tech stack
 
-<h3 font-size="20" align="center">A passionate FUll Stack developer and a student from Sri Lanka.</h3>
+<table align="center">
+<tr><td align="right"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=ts,js,py,java,cs,c,php,dart&perline=10" height="40" alt="Languages" /></td></tr>
+<tr><td align="right"><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,astro,vite,tailwind,bootstrap,threejs,html,css&perline=10" height="40" alt="Frontend" /></td></tr>
+<tr><td align="right"><b>Backend &amp; data</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,laravel,dotnet,prisma,postgres,mysql,mongodb,sqlite,supabase,firebase&perline=10" height="40" alt="Backend and data" /></td></tr>
+<tr><td align="right"><b>Mobile</b></td><td><img src="https://skillicons.dev/icons?i=flutter,androidstudio&perline=10" height="40" alt="Mobile" /></td></tr>
+<tr><td align="right"><b>DevOps</b></td><td><img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,apache,gradle&perline=10" height="40" alt="DevOps" /></td></tr>
+<tr><td align="right"><b>Design &amp; tools</b></td><td><img src="https://skillicons.dev/icons?i=figma,ps,au,vscode,postman,wordpress,arduino,matlab&perline=10" height="40" alt="Design and tools" /></td></tr>
+</table>
 
-- 🌱 I’m currently learning **To be Extroverted** <img align="right" style="width:20rem; height:auto;" src="gif6.gif"/>
+<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+## 📊 GitHub stats
 
-- 👯 I’m looking to collaborate on **React Framework**
-
-- 🤝 I’m looking for help with **Backend Design**
-
-- 👨‍💻 All of my projects are available [@thilankadilshan](github.com/thilankadilshan)
-
-- 💬 Ask me about **System Designs and Anlysis 😆**
-
-- ⚡ Fun fact **Coding is a passion and not profession.**
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<div align="center">
-  <img src="./pic4.gif" alt="github-banner" width="100%"  />
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<h2 align="center">💻Tech Stack <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 32px> </h2>
-
-<div align="center">
-  <img src="https://cdn.simpleicons.org/apache/D22128" height="40" alt="apache logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/arduino/00979D" height="40" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/bootstrap/7952B3" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/canva/00C4CC" height="40" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=figma" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=flutter" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/gradle/02303A" height="40" alt="gradle logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/eslint/4B32C3" height="40" alt="eslint logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt="dot-net logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dart" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/react/61DAFB" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/c/A8B9CC" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/php/777BB4" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postman" height="40" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=wordpress" height="40" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ps" height="40" alt="adobephotoshop logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=au" height="40" alt="adobeaudition logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=laravel" height="40" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=matlab" height="40" alt="matlab logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=sqlite" height="40" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=threejs" height="40" alt="threejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vercel" height="40" alt="vercel logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vite" height="40" alt="vite logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<div align="center">
-<h2>⚡️ Where to find me</h2>
-<p><a target="_blank" href="https://twitter.com/thilankad1" style="display: inline-block;"><img src="https://img.shields.io/badge/twitter-x?style=for-the-badge&logo=x&logoColor=white&color=0f1419" alt="twitter" /></a>
-<a target="_blank" href="https://www.linkedin.com/in/thilankadilshan" style="display: inline-block;"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=0a77b6" alt="linkedin" /></a>
-<a target="_blank" href="https://www.facebook.com/thilanka.dishann" style="display: inline-block;"><img src="https://img.shields.io/badge/facebook-logo?style=for-the-badge&logo=facebook&logoColor=white&color=0866ff" alt="facebook" /></a>
-<a target="_blank" href="https://www.instagram.com/thilanka.dilzhan" style="display: inline-block;"><img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=F35369" alt="instagram" /></a>
-<a target="_blank" href="https://www.youtube.com/@dilshan.diries" style="display: inline-block;"><img src="https://img.shields.io/badge/youtube-logo?style=for-the-badge&logo=youtube&logoColor=white&color=cc0000" alt="youtube" /></a></p>
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<div align="center"><h2>❤️ Support Me</h2>
-<p><p>
-<a href="https://www.buymeacoffee.com/thilankadilshan">
-<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="160" alt="buymeacoffee" />
-</a>
+<!-- Cards below are generated daily by .github/workflows/profile-summary-cards.yml -->
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Profile details" />
 </p>
-</p></div>
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="Stats" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Repos per language" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Most commit language" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="49%" alt="Productive time" />
+</p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=thilankadilshan&hide_border=true&border_radius=12&background=0D1117&ring=3E8E7E&fire=A9CDB8&currStreakNum=E4EEEA&sideNums=E4EEEA&currStreakLabel=A9CDB8&sideLabels=E4EEEA&dates=8B949E&stroke=30363D" width="80%" alt="GitHub streak" />
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thilankadilshan&hide_rank=false&hide_title=false&show_icons=true&count_private=true&include_all_commits=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-    <img src="https://streak-stats.demolab.com?user=thilankadilshan&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thilankadilshan&bg_color=0D1117&color=E4EEEA&line=3E8E7E&point=A9CDB8&area=true&area_color=3E8E7E&hide_border=true&radius=12" width="100%" alt="Contribution activity graph" />
+</p>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=thilankadilshan&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+<!-- ═══════════════════════════ CONTRIBUTIONS ═══════════════════════════ -->
+## 🐍 My contributions, eaten
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<!-- Generated every 12 hours by .github/workflows/contribution-animations.yml into the `output` branch -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/snake.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/snake.svg" />
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/pacman-contribution-graph.svg" />
+  </picture>
+</p>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app?username=thilankadilshan&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-</div>
+<!-- ═══════════════════════════ NOW PLAYING ═══════════════════════════ -->
+## 🎧 Now playing
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<table align="center">
+<tr>
+<td><img src="./sum.jpg" width="96" alt="Now playing cover art" /></td>
+<td>
+<b>Summertime Sadness</b><br/>
+<sub>Lana Del Rey</sub><br/><br/>
+<a href="https://music.youtube.com/watch?v=fRQg_9ulGuI"><img src="https://img.shields.io/badge/Play_on_YouTube_Music-FF0000?style=flat-square&logo=youtubemusic&logoColor=white" alt="Play on YouTube Music" /></a>
+</td>
+</tr>
+</table>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thilankadilshan&radius=16&theme=tokyo-night&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+## ☕ Support
 
-<div align="center">
- <img src="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/snake.svg" alt="Snake animation" />
+<p align="center">
+  If something I built helped you, a coffee keeps the next project coming.<br/><br/>
+  <a href="https://www.buymeacoffee.com/thilankadilshan"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="170" alt="Buy me a coffee" /></a>
+</p>
 
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/pacman-contribution-graph.svg">
-</picture>
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<div align="center">
-  <img src="./sum.jpg" width="150" style="border-radius: 10px;" alt="Summertime Sadness Cover Art" />
-  
-  <br/>
-
-<b>Now Playing on YouTube Music</b>  
- <i>🎶 Summertime Sadness - Lana Del Rey 🎶</i>
-
-[![Play on YouTube Music](https://img.shields.io/badge/▶️%20Play%20on%20YouTube%20Music-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://music.youtube.com/watch?v=fRQg_9ulGuI&si=hUaQ-K4CjvUCF6r5)
-
-</div>
-
-# Thilanka Dilshan — Portfolio
-Software Engineer | Content Creator | Singer from Sri Lanka
-🌐 [thilankadilshan.vercel.app](https://thilankadilshan.vercel.app)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A9CDB8,50:3E8E7E,100:123B36&height=120&section=footer" width="100%" alt="" />
+</p>
