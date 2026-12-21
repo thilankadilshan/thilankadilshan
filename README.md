@@ -34,11 +34,11 @@
 ```ts
 const thilanka = {
   role:        "Software Engineer @ Sharper Labs",
-  location:    "Nochchiyagama, Sri Lanka 🇱🇰",
+  location:    "Nochchiyagama, Sri Lanka",
   focus:       ["Full-stack web", "3D on the web", "AI agents"],
   daily:       ["TypeScript", "Next.js", "React", "Docker"],
-  alsoA:       ["Content creator — Dilshan DevZone", "Singer 🎤"],
-  cricket:     "CRAZY fan 🏏",
+  alsoA:       ["Content creator — Dilshan DevZone", "Singer"],
+  cricket:     "CRAZY fan",
   funFact:     "Coding is a passion, not a profession.",
 };
 ```
@@ -179,9 +179,6 @@ Tourism site showcasing destinations across Sri Lanka.
   <img src="https://streak-stats.demolab.com?user=thilankadilshan&hide_border=true&border_radius=12&background=0D1117&ring=3E8E7E&fire=A9CDB8&currStreakNum=E4EEEA&sideNums=E4EEEA&currStreakLabel=A9CDB8&sideLabels=E4EEEA&dates=8B949E&stroke=30363D" width="80%" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thilankadilshan&bg_color=0D1117&color=E4EEEA&line=3E8E7E&point=A9CDB8&area=true&area_color=3E8E7E&hide_border=true&radius=12" width="100%" alt="Contribution activity graph" />
-</p>
 
 <!-- ═══════════════════════════ CONTRIBUTIONS ═══════════════════════════ -->
 ## 🐍 My contributions, eaten
