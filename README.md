@@ -162,17 +162,16 @@ Tourism site showcasing destinations across Sri Lanka.
 <!-- ═══════════════════════════ STATS ═══════════════════════════ -->
 ## 📊 GitHub stats
 
-<!-- Cards below are generated daily by .github/workflows/profile-summary-cards.yml -->
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Profile details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thilankadilshan&theme=github_dark" width="100%" alt="Profile details" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="Stats" />
-  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thilankadilshan&theme=github_dark" width="49%" alt="Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thilankadilshan&theme=github_dark" width="49%" alt="Repos per language" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Most commit language" />
-  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="49%" alt="Productive time" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=thilankadilshan&theme=github_dark" width="49%" alt="Most commit language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=thilankadilshan&theme=github_dark&utcOffset=5.5" width="49%" alt="Productive time" />
 </p>
 
 <p align="center">
@@ -183,20 +182,8 @@ Tourism site showcasing destinations across Sri Lanka.
 <!-- ═══════════════════════════ CONTRIBUTIONS ═══════════════════════════ -->
 ## 🐍 My contributions, eaten
 
-<!-- Generated every 12 hours by .github/workflows/contribution-animations.yml into the `output` branch -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/snake.svg" />
-    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/snake.svg" />
-  </picture>
-</p>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/pacman-contribution-graph.svg" />
-    <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/pacman-contribution-graph.svg" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/thilankadilshan/thilankadilshan/output/snake.svg" alt="Snake eating my contribution graph" />
 </p>
 
 <!-- ═══════════════════════════ NOW PLAYING ═══════════════════════════ -->
